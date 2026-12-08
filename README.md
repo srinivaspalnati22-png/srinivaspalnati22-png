@@ -1,5 +1,5 @@
 <div align="center">
-
+ 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:020617,35:0B1F4B,70:0E7490,100:22D3EE&text=Palnati%20Srinivas&fontSize=60&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%C2%B7%20Machine%20Learning%20%C2%B7%20Full-Stack%20Engineering&descSize=18&descAlignY=58&descColor=CFFAFE&animation=fadeIn" width="100%" alt="Palnati Srinivas"/>
  
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=1000&color=22D3EE&center=true&vCenter=true&width=780&height=36&lines=Building+intelligent+systems+with+real-world+impact;Turning+ideas+into+working+products;Learn+%E2%86%92+Build+%E2%86%92+Improve+%E2%86%92+Repeat" alt="Typing tagline"/>
